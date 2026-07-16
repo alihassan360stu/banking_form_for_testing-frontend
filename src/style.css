@@ -1,0 +1,248 @@
+body {
+
+    background:#f4f6f9;
+
+    font-family:
+    "Segoe UI",
+    Arial,
+    sans-serif;
+
+}
+
+
+/* Header */
+
+.navbar {
+
+    padding:15px 25px;
+
+    box-shadow:
+    0 2px 10px rgba(0,0,0,.15);
+
+}
+
+
+
+
+
+/* Main title */
+
+h3 {
+
+    font-weight:600;
+
+    color:#1f2937;
+
+}
+
+
+
+
+
+/* Cards */
+
+.card {
+
+    border:none;
+
+    border-radius:12px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.08);
+
+}
+
+
+
+
+
+.card-body {
+
+    padding:25px;
+
+}
+
+
+
+
+/* Buttons */
+
+.btn {
+
+    border-radius:8px;
+
+}
+
+
+
+
+
+.btn-primary {
+
+    background:#0d6efd;
+
+}
+
+
+
+
+
+/* Table */
+
+.table {
+
+    margin-bottom:0;
+
+}
+
+
+
+.table thead th {
+
+    padding:15px;
+
+    font-size:14px;
+
+}
+
+
+
+
+.table tbody td {
+
+    padding:14px;
+
+    vertical-align:middle;
+
+}
+
+
+
+
+
+.table-hover tbody tr:hover {
+
+    background:#f1f5ff;
+
+}
+
+
+
+
+
+/* Badge */
+
+.badge {
+
+    padding:8px 12px;
+
+    border-radius:20px;
+
+}
+
+
+
+
+
+/* Modal */
+
+.modal {
+
+    background:
+    rgba(0,0,0,.5);
+
+}
+
+
+
+
+.modal-content {
+
+    border-radius:15px;
+
+    border:none;
+
+}
+
+
+
+
+.modal-header {
+
+    background:#0d6efd;
+
+    color:white;
+
+    border-radius:
+    15px 15px 0 0;
+
+}
+
+
+
+
+
+/* Form */
+
+
+.form-control,
+.form-select {
+
+
+    border-radius:8px;
+
+    padding:10px;
+
+
+}
+
+
+
+
+.form-control:focus,
+.form-select:focus {
+
+
+    border-color:#0d6efd;
+
+    box-shadow:
+    0 0 0 .2rem rgba(13,110,253,.15);
+
+
+}
+
+
+
+
+
+label {
+
+
+    font-weight:500;
+
+    margin-bottom:6px;
+
+    color:#374151;
+
+}
+
+
+
+
+
+/* Dashboard header */
+
+
+.dashboard-header {
+
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+
+}
